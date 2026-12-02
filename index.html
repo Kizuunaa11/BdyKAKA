@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#fff9f1" />
+    <meta
+      name="description"
+      content="A dreamy birthday universe made especially for Ook Citra."
+    />
+    <title>A Little World of Ook Citra</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Shadows+Into+Light&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient--one" aria-hidden="true"></div>
+    <div class="ambient ambient--two" aria-hidden="true"></div>
+
+    <div class="opening-screen" id="openingScreen" role="dialog" aria-modal="true" aria-labelledby="openingTitle">
+      <div class="opening-stars" aria-hidden="true">
+        <span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span>
+      </div>
+      <div class="cloud cloud--left" aria-hidden="true"></div>
+      <div class="cloud cloud--right" aria-hidden="true"></div>
+      <div class="opening-card">
+        <p class="eyebrow">a tiny invitation</p>
+        <div class="opening-orbit" aria-hidden="true"><span>✿</span><span>✦</span><span>♡</span></div>
+        <h1 id="openingTitle">Happy Birthday,<br /><em>Ook Citra!</em></h1>
+        <p class="opening-subtitle">A little world, made just for you.</p>
+        <p class="opening-date">December 3rd · today is all about you</p>
+        <button class="button button--primary button--large" id="exploreButton" type="button">
+          Let’s Explore <span aria-hidden="true">→</span>
+        </button>
+        <p class="opening-hint">turn the page when you’re ready</p>
+      </div>
+    </div>
+
+    <header class="site-header" id="siteHeader">
+      <a class="brand" href="#top" aria-label="Back to the beginning">OC <span>✦</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#memories">Memories</a>
+        <a href="#playground">Playground</a>
+        <a href="#letter">Letter</a>
+      </nav>
+      <div class="header-progress" aria-label="Page progress"><span id="progressBar"></span></div>
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell" aria-labelledby="heroTitle">
+        <div class="hero-decoration hero-decoration--flower" aria-hidden="true">✿</div>
+        <div class="hero-decoration hero-decoration--sparkle" aria-hidden="true">✦</div>
+        <div class="hero-decoration hero-decoration--butterfly" aria-hidden="true">ʚɞ</div>
+        <div class="hero-copy reveal">
+          <p class="eyebrow">chapter 01 · today is your day</p>
+          <h2 id="heroTitle">Today, the world feels a little <em>more beautiful.</em></h2>
+          <p class="hero-lede">Because someone as wonderful as you was born today.</p>
+          <p class="hero-signoff">Happy Birthday, Ook Citra <span aria-hidden="true">♡</span></p>
+          <a class="scroll-cue" href="#memories"><span class="scroll-cue__line"></span>Scroll to discover little surprises</a>
+        </div>
+        <div class="hero-art reveal reveal--delay" aria-hidden="true">
+          <div class="sun-disc">
+            <img class="hero-portrait" src="./public/foto/WhatsApp%20Image%202026-12-02%20at%2017.57.10%20(2).jpeg" alt="Foto Ook Citra" />
+          </div>
+          <div class="hero-cloud hero-cloud--a"></div>
+          <div class="hero-cloud hero-cloud--b"></div>
+          <div class="hero-note"><span>you are<br /><strong>so loved</strong></span><i>♡</i></div>
+          <div class="hero-stamp">03<br /><small>DEC</small></div>
+        </div>
+      </section>
+
+      <section class="story-section memories-section section-shell" id="memories" aria-labelledby="memoriesTitle">
+        <div class="section-intro reveal">
+          <p class="eyebrow">chapter 02 · the scrapbook</p>
+          <h2 id="memoriesTitle">Little moments,<br /><em>big memories.</em></h2>
+          <p>Some moments are too lovely to simply let them pass. Here are a few tiny pages from a life that keeps getting brighter.</p>
+        </div>
+        <div class="memory-board" id="memoryBoard" aria-label="Memory scrapbook"></div>
+        <p class="hand-note reveal">more pages are waiting to be made ✿</p>
+      </section>
+
+      <section class="gallery-section section-shell" id="gallery" aria-labelledby="galleryTitle">
+        <div class="section-intro section-intro--wide reveal">
+          <div>
+            <p class="eyebrow">chapter 03 · the photo wall</p>
+            <h2 id="galleryTitle">A collection of<br /><em>favorite moments.</em></h2>
+          </div>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </section>
+
+      <section class="playground-section section-shell" id="playground" aria-labelledby="playgroundTitle">
+        <div class="section-intro reveal">
+          <p class="eyebrow">chapter 04 · the playground</p>
+          <h2 id="playgroundTitle">A little<br /><em>playground!</em></h2>
+          <p>Because birthdays should come with a little fun. Pick a game and stay for the tiny surprises.</p>
+        </div>
+
+        <div class="game-grid">
+          <article class="game-card game-card--match reveal" aria-labelledby="matchTitle">
+            <div class="game-card__header"><span class="game-number">01</span><span class="game-icon" aria-hidden="true">♡</span></div>
+            <h3 id="matchTitle">Memory match</h3>
+            <p>Find every pair of little birthday symbols.</p>
+            <div class="game-stats"><span>Moves <strong id="movesCount">0</strong></span><span>Pairs <strong id="pairsCount">0/6</strong></span></div>
+            <div class="match-grid" id="matchGrid" aria-label="Memory matching cards"></div>
+            <p class="game-message" id="matchMessage" role="status"></p>
+            <button class="button button--small button--outline" id="matchReset" type="button">Shuffle again</button>
+          </article>
+
+          <article class="game-card game-card--stars reveal reveal--delay" aria-labelledby="starsTitle">
+            <div class="game-card__header"><span class="game-number">02</span><span class="game-icon" aria-hidden="true">✦</span></div>
+            <h3 id="starsTitle">Find the hidden stars</h3>
+            <p>There are seven tiny stars hiding in this sky.</p>
+            <div class="game-stats"><span>Found <strong id="starsCount">0/7</strong></span><span id="starsStatus">keep looking</span></div>
+            <div class="star-scene" id="starScene" aria-label="A starry scene. Find and tap all seven hidden stars."></div>
+            <p class="game-message" id="starsMessage" role="status"></p>
+            <button class="button button--small button--outline" id="starsReset" type="button">Hide them again</button>
+          </article>
+
+          <article class="game-card game-card--quiz reveal reveal--delay-2" aria-labelledby="quizTitle">
+            <div class="game-card__header"><span class="game-number">03</span><span class="game-icon" aria-hidden="true">☼</span></div>
+            <h3 id="quizTitle">A little birthday quiz</h3>
+            <p id="quizPrompt">A few very important questions...</p>
+            <div class="quiz-progress"><span id="quizProgressBar"></span></div>
+            <div id="quizContent"></div>
+            <p class="game-message" id="quizMessage" role="status"></p>
+            <button class="button button--small button--outline is-hidden" id="quizReset" type="button">Play again</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="letter-section section-shell" id="letter" aria-labelledby="letterTitle">
+        <div class="section-intro reveal">
+          <p class="eyebrow">chapter 05 · something from the heart</p>
+          <h2 id="letterTitle">A little<br /><em>letter for you.</em></h2>
+          <p>There are a few words that deserve their own page. Open the envelope whenever you’re ready.</p>
+        </div>
+        <div class="letter-stage reveal reveal--delay">
+          <button class="envelope" id="envelope" type="button" aria-expanded="false" aria-controls="birthdayLetter">
+            <span class="envelope__back"></span><span class="envelope__paper"></span><span class="envelope__flap"></span>
+            <span class="envelope__seal">OC</span><span class="envelope__label">for Ook Citra · with love</span>
+          </button>
+          <div class="letter-paper" id="birthdayLetter" hidden>
+            <p class="letter-date">December 3rd</p>
+            <div id="letterCopy"></div>
+            <p class="letter-signature" id="letterSignature"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="final-section section-shell" id="finale" aria-labelledby="finalTitle">
+        <div class="final-stars" aria-hidden="true"><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span></div>
+        <div class="final-copy reveal">
+          <p class="eyebrow">the last page · for now</p>
+          <h2 id="finalTitle">Here’s to another<br /><em>beautiful chapter.</em></h2>
+          <p>May your days be filled with laughter, your dreams with possibilities, and your life with moments worth remembering.</p>
+          <p class="final-message">Happy Birthday, Ook Citra.</p>
+          <button class="button button--primary" id="replayButton" type="button">Experience it again <span aria-hidden="true">↗</span></button>
+        </div>
+        <button class="secret-star" id="secretStar" type="button" aria-label="A hidden surprise">✦</button>
+        <div class="final-flower" aria-hidden="true">✿</div>
+      </section>
+    </main>
+
+    <div class="music-player" id="musicPlayer">
+      <audio id="birthdayAudio" preload="none" src="./public/music/Tulus_-_Monokrom_(mp3.pm).mp3"></audio>
+      <button class="music-toggle" id="musicToggle" type="button" aria-label="Play background music" aria-pressed="false"><span class="music-icon">♪</span></button>
+      <div class="music-info"><span class="music-label">little soundtrack</span><span class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+      <label class="volume-control" aria-label="Music volume"><span aria-hidden="true">−</span><input id="volumeControl" type="range" min="0" max="1" step="0.05" value="0.45" /><span aria-hidden="true">+</span></label>
+      <button class="mute-toggle" id="muteToggle" type="button" aria-label="Mute music">◖</button>
+    </div>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>
+      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close photo">×</button>
+      <button class="lightbox-arrow lightbox-arrow--prev" id="lightboxPrev" type="button" aria-label="Previous photo">←</button>
+      <figure><img id="lightboxImage" alt="" /><figcaption id="lightboxCaption"></figcaption></figure>
+      <button class="lightbox-arrow lightbox-arrow--next" id="lightboxNext" type="button" aria-label="Next photo">→</button>
+    </div>
+
+    <div class="secret-modal" id="secretModal" role="dialog" aria-modal="true" aria-labelledby="secretTitle" hidden>
+      <div class="secret-card"><button class="modal-close" id="secretClose" type="button" aria-label="Close surprise">×</button><div class="secret-card__star" aria-hidden="true">✦</div><p class="eyebrow">you found the secret</p><h2 id="secretTitle">A tiny reminder</h2><p id="secretCopy"></p><span class="secret-sparkles" aria-hidden="true">✧ · ✦ · ✧</span></div>
+    </div>
+
+    <div class="prank-warning" id="prankWarning" role="alertdialog" aria-live="assertive" aria-label="Birthday warning" hidden>
+      <div class="prank-warning__box"><span class="prank-warning__icon" aria-hidden="true">⚠</span><p class="prank-warning__title">WARNING</p><p class="prank-warning__message">Adek mu butuh duit!</p><p class="prank-warning__joke">Bercanda wkwkwk · HBD! ✦</p></div>
+    </div>
+
+    <div class="toast" id="toast" role="status"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
